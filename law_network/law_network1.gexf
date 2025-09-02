@@ -1,0 +1,841 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2024-12-10">
+    <creator>NetworkX 3.1</creator>
+  </meta>
+  <graph defaultedgetype="directed" mode="static" name="">
+    <attributes mode="static" class="edge">
+      <attribute id="5" title="networkx_key" type="long" />
+    </attributes>
+    <attributes mode="static" class="node">
+      <attribute id="0" title="title" type="string" />
+      <attribute id="1" title="declr_date" type="string" />
+      <attribute id="2" title="declr_num" type="long" />
+      <attribute id="3" title="enforce_date" type="string" />
+      <attribute id="4" title="category" type="string" />
+    </attributes>
+    <nodes>
+      <node id="1949122000000002" label="1949122000000002">
+        <attvalues>
+          <attvalue for="0" value="검찰청법" />
+          <attvalue for="1" value="1949-12-20 00:00:00" />
+          <attvalue for="2" value="81" />
+          <attvalue for="3" value="1949-12-20 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1949112400000002" label="1949112400000002">
+        <attvalues>
+          <attvalue for="0" value="계엄법" />
+          <attvalue for="1" value="1949-11-24 00:00:00" />
+          <attvalue for="2" value="69" />
+          <attvalue for="3" value="1949-11-24 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1948083000000002" label="1948083000000002">
+        <attvalues>
+          <attvalue for="0" value="공포식령" />
+          <attvalue for="1" value="1949-06-06 00:00:00" />
+          <attvalue for="2" value="129" />
+          <attvalue for="3" value="1949-06-06 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1949112300000001" label="1949112300000001">
+        <attvalues>
+          <attvalue for="0" value="관세법" />
+          <attvalue for="1" value="1949-11-23 00:00:00" />
+          <attvalue for="2" value="67" />
+          <attvalue for="3" value="1949-11-23 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1949123100000001" label="1949123100000001">
+        <attvalues>
+          <attvalue for="0" value="교육법" />
+          <attvalue for="1" value="1949-12-31 00:00:00" />
+          <attvalue for="2" value="86" />
+          <attvalue for="3" value="1949-12-31 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1950021300000002" label="1950021300000002">
+        <attvalues>
+          <attvalue for="0" value="교통사업특별회계법" />
+          <attvalue for="1" value="1950-02-13 00:00:00" />
+          <attvalue for="2" value="94" />
+          <attvalue for="3" value="1949-01-01 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1949081200000001" label="1949081200000001">
+        <attvalues>
+          <attvalue for="0" value="국가공무원법" />
+          <attvalue for="1" value="1949-08-12 00:00:00" />
+          <attvalue for="2" value="44" />
+          <attvalue for="3" value="1949-08-12 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1948120100000002" label="1948120100000002">
+        <attvalues>
+          <attvalue for="0" value="국가보안법" />
+          <attvalue for="1" value="1948-12-01 00:00:00" />
+          <attvalue for="2" value="10" />
+          <attvalue for="3" value="1948-12-01 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1949100100000001" label="1949100100000001">
+        <attvalues>
+          <attvalue for="0" value="국경일에관한법률" />
+          <attvalue for="1" value="1949-10-01 00:00:00" />
+          <attvalue for="2" value="53" />
+          <attvalue for="3" value="1949-10-01 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1948113000000001" label="1948113000000001">
+        <attvalues>
+          <attvalue for="0" value="국군조직법" />
+          <attvalue for="1" value="1948-11-30 00:00:00" />
+          <attvalue for="2" value="9" />
+          <attvalue for="3" value="1948-11-30 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1950021300000004" label="1950021300000004">
+        <attvalues>
+          <attvalue for="0" value="국민생명보험과우편연금특별회계법" />
+          <attvalue for="1" value="1950-02-13 00:00:00" />
+          <attvalue for="2" value="96" />
+          <attvalue for="3" value="1949-01-01 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1949051200000002" label="1949051200000002">
+        <attvalues>
+          <attvalue for="0" value="국민생명보험의보험금액에관한법률" />
+          <attvalue for="1" value="1949-05-12 00:00:00" />
+          <attvalue for="2" value="29" />
+          <attvalue for="3" value="1949-05-12 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1949122000000003" label="1949122000000003">
+        <attvalues>
+          <attvalue for="0" value="국세징수법" />
+          <attvalue for="1" value="1949-12-20 00:00:00" />
+          <attvalue for="2" value="82" />
+          <attvalue for="3" value="1949-12-20 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1949101000000002" label="1949101000000002">
+        <attvalues>
+          <attvalue for="0" value="국유재산처분에관한임시조치법" />
+          <attvalue for="1" value="1949-10-10 00:00:00" />
+          <attvalue for="2" value="58" />
+          <attvalue for="3" value="1949-10-10 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1948122000000001" label="1948122000000001">
+        <attvalues>
+          <attvalue for="0" value="국적법" />
+          <attvalue for="1" value="1948-12-20 00:00:00" />
+          <attvalue for="2" value="16" />
+          <attvalue for="3" value="1948-12-20 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1949121900000003" label="1949121900000003">
+        <attvalues>
+          <attvalue for="0" value="국채금특별회계법" />
+          <attvalue for="1" value="1949-12-19 00:00:00" />
+          <attvalue for="2" value="77" />
+          <attvalue for="3" value="1949-12-19 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1949121900000001" label="1949121900000001">
+        <attvalues>
+          <attvalue for="0" value="국채법" />
+          <attvalue for="1" value="1949-12-19 00:00:00" />
+          <attvalue for="2" value="75" />
+          <attvalue for="3" value="1949-12-19 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1948100200000001" label="1948100200000001">
+        <attvalues>
+          <attvalue for="0" value="국회법" />
+          <attvalue for="1" value="1949-07-29 00:00:00" />
+          <attvalue for="2" value="38" />
+          <attvalue for="3" value="1949-07-29 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1949080300000002" label="1949080300000002">
+        <attvalues>
+          <attvalue for="0" value="국회의원보궐선거임시조치법" />
+          <attvalue for="1" value="1949-08-03 00:00:00" />
+          <attvalue for="2" value="40" />
+          <attvalue for="3" value="1949-08-03 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1949033100000001" label="1949033100000001">
+        <attvalues>
+          <attvalue for="0" value="국회의원보수에관한법률" />
+          <attvalue for="1" value="1949-03-31 00:00:00" />
+          <attvalue for="2" value="23" />
+          <attvalue for="3" value="1949-03-31 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1948122300000001" label="1948122300000001">
+        <attvalues>
+          <attvalue for="0" value="국회의원선거법" />
+          <attvalue for="1" value="1948-12-23 00:00:00" />
+          <attvalue for="2" value="17" />
+          <attvalue for="3" value="1948-12-23 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1949072200000002" label="1949072200000002">
+        <attvalues>
+          <attvalue for="0" value="귀속재산임시조치법" />
+          <attvalue for="1" value="1949-07-22 00:00:00" />
+          <attvalue for="2" value="36" />
+          <attvalue for="3" value="1949-07-22 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1949121900000007" label="1949121900000007">
+        <attvalues>
+          <attvalue for="0" value="귀속재산처리법" />
+          <attvalue for="1" value="1949-12-19 00:00:00" />
+          <attvalue for="2" value="74" />
+          <attvalue for="3" value="1949-12-19 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1950021600000002" label="1950021600000002">
+        <attvalues>
+          <attvalue for="0" value="귀속재산처리특별회계법" />
+          <attvalue for="1" value="1950-02-16 00:00:00" />
+          <attvalue for="2" value="98" />
+          <attvalue for="3" value="1949-01-01 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1949112400000003" label="1949112400000003">
+        <attvalues>
+          <attvalue for="0" value="기부통제법" />
+          <attvalue for="1" value="1949-11-24 00:00:00" />
+          <attvalue for="2" value="68" />
+          <attvalue for="3" value="1949-11-24 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1949050200000001" label="1949050200000001">
+        <attvalues>
+          <attvalue for="0" value="내무부지방토목관서설치법" />
+          <attvalue for="1" value="1949-05-02 00:00:00" />
+          <attvalue for="2" value="27" />
+          <attvalue for="3" value="1949-05-02 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1949081300000004" label="1949081300000004">
+        <attvalues>
+          <attvalue for="0" value="농산물검사법" />
+          <attvalue for="1" value="1949-08-13 00:00:00" />
+          <attvalue for="2" value="49" />
+          <attvalue for="3" value="1949-08-13 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1949062100000001" label="1949062100000001">
+        <attvalues>
+          <attvalue for="0" value="농지개혁법" />
+          <attvalue for="1" value="1949-06-21 00:00:00" />
+          <attvalue for="2" value="31" />
+          <attvalue for="3" value="1949-06-21 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1948071700000001" label="1948071700000001">
+        <attvalues>
+          <attvalue for="0" value="대한민국헌법" />
+          <attvalue for="1" value="1948-07-17 00:00:00" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="1948-07-17 00:00:00" />
+          <attvalue for="4" value="기타" />
+        </attvalues>
+      </node>
+      <node id="1949043000000002" label="1949043000000002">
+        <attvalues>
+          <attvalue for="0" value="대한적십자사조직법" />
+          <attvalue for="1" value="1949-04-30 00:00:00" />
+          <attvalue for="2" value="25" />
+          <attvalue for="3" value="1949-04-30 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1949101000000001" label="1949101000000001">
+        <attvalues>
+          <attvalue for="0" value="대한조선공사법" />
+          <attvalue for="1" value="1949-10-10 00:00:00" />
+          <attvalue for="2" value="57" />
+          <attvalue for="3" value="1949-10-10 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1949100800000001" label="1949100800000001">
+        <attvalues>
+          <attvalue for="0" value="대한해운공사법" />
+          <attvalue for="1" value="1949-10-08 00:00:00" />
+          <attvalue for="2" value="56" />
+          <attvalue for="3" value="1949-10-08 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1949121900000006" label="1949121900000006">
+        <attvalues>
+          <attvalue for="0" value="반민족행위재판기관임시조직법" />
+          <attvalue for="1" value="1949-12-19 00:00:00" />
+          <attvalue for="2" value="78" />
+          <attvalue for="3" value="1949-12-19 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1948092200000001" label="1948092200000001">
+        <attvalues>
+          <attvalue for="0" value="반민족행위처벌법" />
+          <attvalue for="1" value="1949-10-04 00:00:00" />
+          <attvalue for="2" value="54" />
+          <attvalue for="3" value="1949-10-04 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1950020900000005" label="1950020900000005">
+        <attvalues>
+          <attvalue for="0" value="방송사업특별회계법" />
+          <attvalue for="1" value="1950-02-09 00:00:00" />
+          <attvalue for="2" value="89" />
+          <attvalue for="3" value="1949-01-01 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1949092600000001" label="1949092600000001">
+        <attvalues>
+          <attvalue for="0" value="법원조직법" />
+          <attvalue for="1" value="1949-09-26 00:00:00" />
+          <attvalue for="2" value="51" />
+          <attvalue for="3" value="1949-09-26 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1949110700000002" label="1949110700000002">
+        <attvalues>
+          <attvalue for="0" value="변호사법" />
+          <attvalue for="1" value="1949-11-07 00:00:00" />
+          <attvalue for="2" value="63" />
+          <attvalue for="3" value="1949-11-07 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1949080600000001" label="1949080600000001">
+        <attvalues>
+          <attvalue for="0" value="병역법" />
+          <attvalue for="1" value="1949-08-06 00:00:00" />
+          <attvalue for="2" value="41" />
+          <attvalue for="3" value="1949-08-06 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1948083000000001" label="1948083000000001">
+        <attvalues>
+          <attvalue for="0" value="사면법" />
+          <attvalue for="1" value="1948-08-30 00:00:00" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="1948-08-30 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1949112800000001" label="1949112800000001">
+        <attvalues>
+          <attvalue for="0" value="상표법" />
+          <attvalue for="1" value="1949-11-28 00:00:00" />
+          <attvalue for="2" value="71" />
+          <attvalue for="3" value="1949-11-28 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1949020900000001" label="1949020900000001">
+        <attvalues>
+          <attvalue for="0" value="세관관서설치법" />
+          <attvalue for="1" value="1949-02-09 00:00:00" />
+          <attvalue for="2" value="19" />
+          <attvalue for="3" value="1949-02-09 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1949121900000002" label="1949121900000002">
+        <attvalues>
+          <attvalue for="0" value="세입보전국채법" />
+          <attvalue for="1" value="1949-12-19 00:00:00" />
+          <attvalue for="2" value="76" />
+          <attvalue for="3" value="1949-12-19 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1949053100000001" label="1949053100000001">
+        <attvalues>
+          <attvalue for="0" value="소득세및사업세결정에대한임시조치에관한법률" />
+          <attvalue for="1" value="1949-05-31 00:00:00" />
+          <attvalue for="2" value="30" />
+          <attvalue for="3" value="1949-05-31 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1949072200000001" label="1949072200000001">
+        <attvalues>
+          <attvalue for="0" value="식량임시긴급조치법" />
+          <attvalue for="1" value="1949-11-17 00:00:00" />
+          <attvalue for="2" value="66" />
+          <attvalue for="3" value="1949-11-17 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1948120400000001" label="1948120400000001">
+        <attvalues>
+          <attvalue for="0" value="심계원법" />
+          <attvalue for="1" value="1948-12-04 00:00:00" />
+          <attvalue for="2" value="12" />
+          <attvalue for="3" value="1948-12-04 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1948100900000001" label="1948100900000001">
+        <attvalues>
+          <attvalue for="0" value="양곡매입법" />
+          <attvalue for="1" value="1948-10-09 00:00:00" />
+          <attvalue for="2" value="7" />
+          <attvalue for="3" value="1948-10-09 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1949042800000001" label="1949042800000001">
+        <attvalues>
+          <attvalue for="0" value="어업에관한임시조치법" />
+          <attvalue for="1" value="1949-11-12 00:00:00" />
+          <attvalue for="2" value="64" />
+          <attvalue for="3" value="1949-11-12 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1948092500000001" label="1948092500000001">
+        <attvalues>
+          <attvalue for="0" value="연호에관한법률" />
+          <attvalue for="1" value="1948-09-25 00:00:00" />
+          <attvalue for="2" value="4" />
+          <attvalue for="3" value="1948-09-25 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1949081300000005" label="1949081300000005">
+        <attvalues>
+          <attvalue for="0" value="영업세법" />
+          <attvalue for="1" value="1949-08-13 00:00:00" />
+          <attvalue for="2" value="48" />
+          <attvalue for="3" value="1949-08-13 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1949121000000001" label="1949121000000001">
+        <attvalues>
+          <attvalue for="0" value="외자구매처임시설치법" />
+          <attvalue for="1" value="1949-12-10 00:00:00" />
+          <attvalue for="2" value="72" />
+          <attvalue for="3" value="1949-12-10 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1950020900000004" label="1950020900000004">
+        <attvalues>
+          <attvalue for="0" value="외자특별회계법" />
+          <attvalue for="1" value="1950-02-09 00:00:00" />
+          <attvalue for="2" value="88" />
+          <attvalue for="3" value="1949-01-01 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1949051200000001" label="1949051200000001">
+        <attvalues>
+          <attvalue for="0" value="우편연금의연액에관한법률" />
+          <attvalue for="1" value="1949-05-12 00:00:00" />
+          <attvalue for="2" value="28" />
+          <attvalue for="3" value="1949-05-12 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1949100100000002" label="1949100100000002">
+        <attvalues>
+          <attvalue for="0" value="유흥음식세법" />
+          <attvalue for="1" value="1949-10-01 00:00:00" />
+          <attvalue for="2" value="52" />
+          <attvalue for="3" value="1949-10-01 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1949012700000001" label="1949012700000001">
+        <attvalues>
+          <attvalue for="0" value="인구조사법" />
+          <attvalue for="1" value="1949-01-27 00:00:00" />
+          <attvalue for="2" value="18" />
+          <attvalue for="3" value="1949-02-17 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1949121900000004" label="1949121900000004">
+        <attvalues>
+          <attvalue for="0" value="임시외자관리청설치법" />
+          <attvalue for="1" value="1949-12-19 00:00:00" />
+          <attvalue for="2" value="79" />
+          <attvalue for="3" value="1949-12-19 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1948120100000001" label="1948120100000001">
+        <attvalues>
+          <attvalue for="0" value="임시우편단속법" />
+          <attvalue for="1" value="1948-12-01 00:00:00" />
+          <attvalue for="2" value="11" />
+          <attvalue for="3" value="1948-12-01 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1949081000000001" label="1949081000000001">
+        <attvalues>
+          <attvalue for="0" value="임시조세조치법" />
+          <attvalue for="1" value="1949-08-10 00:00:00" />
+          <attvalue for="2" value="43" />
+          <attvalue for="3" value="1949-08-10 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1949102100000002" label="1949102100000002">
+        <attvalues>
+          <attvalue for="0" value="입장세법" />
+          <attvalue for="1" value="1949-10-21 00:00:00" />
+          <attvalue for="2" value="61" />
+          <attvalue for="3" value="1949-10-21 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1949112400000001" label="1949112400000001">
+        <attvalues>
+          <attvalue for="0" value="재외국민등록법" />
+          <attvalue for="1" value="1949-11-24 00:00:00" />
+          <attvalue for="2" value="70" />
+          <attvalue for="3" value="1949-11-24 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1950020900000002" label="1950020900000002">
+        <attvalues>
+          <attvalue for="0" value="전매사업특별회계법" />
+          <attvalue for="1" value="1950-02-09 00:00:00" />
+          <attvalue for="2" value="90" />
+          <attvalue for="3" value="1949-01-01 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1948071700000002" label="1948071700000002">
+        <attvalues>
+          <attvalue for="0" value="정부조직법" />
+          <attvalue for="1" value="1949-03-25 00:00:00" />
+          <attvalue for="2" value="22" />
+          <attvalue for="3" value="1949-04-15 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1949102100000001" label="1949102100000001">
+        <attvalues>
+          <attvalue for="0" value="주세법" />
+          <attvalue for="1" value="1949-10-21 00:00:00" />
+          <attvalue for="2" value="60" />
+          <attvalue for="3" value="1949-10-21 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1949021500000001" label="1949021500000001">
+        <attvalues>
+          <attvalue for="0" value="지방교통관서설치법" />
+          <attvalue for="1" value="1949-02-15 00:00:00" />
+          <attvalue for="2" value="20" />
+          <attvalue for="3" value="1949-02-15 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1949080300000001" label="1949080300000001">
+        <attvalues>
+          <attvalue for="0" value="지방세무관서설치법" />
+          <attvalue for="1" value="1949-08-03 00:00:00" />
+          <attvalue for="2" value="39" />
+          <attvalue for="3" value="1949-08-03 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1949080900000001" label="1949080900000001">
+        <attvalues>
+          <attvalue for="0" value="지방세에관한임시조치법" />
+          <attvalue for="1" value="1949-08-09 00:00:00" />
+          <attvalue for="2" value="42" />
+          <attvalue for="3" value="1949-08-15 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1949070400000001" label="1949070400000001">
+        <attvalues>
+          <attvalue for="0" value="지방자치법" />
+          <attvalue for="1" value="1949-07-04 00:00:00" />
+          <attvalue for="2" value="32" />
+          <attvalue for="3" value="1949-08-15 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1949021500000002" label="1949021500000002">
+        <attvalues>
+          <attvalue for="0" value="지방전매관서설치법" />
+          <attvalue for="1" value="1949-02-15 00:00:00" />
+          <attvalue for="2" value="21" />
+          <attvalue for="3" value="1949-02-15 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1949081300000001" label="1949081300000001">
+        <attvalues>
+          <attvalue for="0" value="지방체신관서설치법" />
+          <attvalue for="1" value="1949-08-13 00:00:00" />
+          <attvalue for="2" value="47" />
+          <attvalue for="3" value="1949-08-13 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1949122000000001" label="1949122000000001">
+        <attvalues>
+          <attvalue for="0" value="청량음료세법" />
+          <attvalue for="1" value="1949-12-20 00:00:00" />
+          <attvalue for="2" value="83" />
+          <attvalue for="3" value="1949-12-20 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1949072600000001" label="1949072600000001">
+        <attvalues>
+          <attvalue for="0" value="축우도살제한법" />
+          <attvalue for="1" value="1949-07-26 00:00:00" />
+          <attvalue for="2" value="37" />
+          <attvalue for="3" value="1949-07-26 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1949043000000001" label="1949043000000001">
+        <attvalues>
+          <attvalue for="0" value="통상우편물의종류및요금에관한법률" />
+          <attvalue for="1" value="1949-04-30 00:00:00" />
+          <attvalue for="2" value="26" />
+          <attvalue for="3" value="1949-04-30 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1950021300000001" label="1950021300000001">
+        <attvalues>
+          <attvalue for="0" value="통신사업특별회계법" />
+          <attvalue for="1" value="1950-02-13 00:00:00" />
+          <attvalue for="2" value="95" />
+          <attvalue for="3" value="1949-01-01 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1948100900000002" label="1948100900000002">
+        <attvalues>
+          <attvalue for="0" value="한글전용에관한법률" />
+          <attvalue for="1" value="1948-10-09 00:00:00" />
+          <attvalue for="2" value="6" />
+          <attvalue for="3" value="1948-10-09 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1949121900000005" label="1949121900000005">
+        <attvalues>
+          <attvalue for="0" value="헌병과국군정보기관의수사한계에관한법률" />
+          <attvalue for="1" value="1949-12-19 00:00:00" />
+          <attvalue for="2" value="80" />
+          <attvalue for="3" value="1949-12-19 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1949081300000002" label="1949081300000002">
+        <attvalues>
+          <attvalue for="0" value="후생복표금특별회계법" />
+          <attvalue for="1" value="1949-08-13 00:00:00" />
+          <attvalue for="2" value="46" />
+          <attvalue for="3" value="1949-08-13 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1949081300000003" label="1949081300000003">
+        <attvalues>
+          <attvalue for="0" value="후생복표발행법" />
+          <attvalue for="1" value="1949-08-13 00:00:00" />
+          <attvalue for="2" value="45" />
+          <attvalue for="3" value="1949-08-13 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="1949122000000002" target="1949092600000001" id="0">
+        <attvalues>
+          <attvalue for="5" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="1949112300000001" target="1949122000000003" id="1">
+        <attvalues>
+          <attvalue for="5" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="1949112300000001" target="1949122000000003" id="2">
+        <attvalues>
+          <attvalue for="5" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="1949112300000001" target="1949122000000003" id="3">
+        <attvalues>
+          <attvalue for="5" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="1949112300000001" target="1949122000000003" id="4">
+        <attvalues>
+          <attvalue for="5" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="1948113000000001" target="1948071700000001" id="5">
+        <attvalues>
+          <attvalue for="5" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="1948113000000001" target="1948071700000002" id="6">
+        <attvalues>
+          <attvalue for="5" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="1949121900000007" target="1948071700000001" id="7">
+        <attvalues>
+          <attvalue for="5" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="1949121900000007" target="1948071700000001" id="8">
+        <attvalues>
+          <attvalue for="5" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="1949121900000007" target="1949062100000001" id="9">
+        <attvalues>
+          <attvalue for="5" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="1949121900000007" target="1949062100000001" id="10">
+        <attvalues>
+          <attvalue for="5" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="1949121900000007" target="1949062100000001" id="11">
+        <attvalues>
+          <attvalue for="5" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="1948071700000001" target="1948100200000001" id="12">
+        <attvalues>
+          <attvalue for="5" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="1949102100000001" target="1949122000000003" id="13">
+        <attvalues>
+          <attvalue for="5" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="1949102100000001" target="1949122000000003" id="14">
+        <attvalues>
+          <attvalue for="5" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="1949102100000001" target="1949112300000001" id="15">
+        <attvalues>
+          <attvalue for="5" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="1949070400000001" target="1948122300000001" id="16">
+        <attvalues>
+          <attvalue for="5" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="1949070400000001" target="1948122300000001" id="17">
+        <attvalues>
+          <attvalue for="5" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="1949070400000001" target="1948122300000001" id="18">
+        <attvalues>
+          <attvalue for="5" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="1949070400000001" target="1948122300000001" id="19">
+        <attvalues>
+          <attvalue for="5" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="1949070400000001" target="1948122300000001" id="20">
+        <attvalues>
+          <attvalue for="5" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="1949070400000001" target="1948122300000001" id="21">
+        <attvalues>
+          <attvalue for="5" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="1949070400000001" target="1948122300000001" id="22">
+        <attvalues>
+          <attvalue for="5" value="6" />
+        </attvalues>
+      </edge>
+      <edge source="1949070400000001" target="1948122300000001" id="23">
+        <attvalues>
+          <attvalue for="5" value="7" />
+        </attvalues>
+      </edge>
+      <edge source="1949070400000001" target="1948122300000001" id="24">
+        <attvalues>
+          <attvalue for="5" value="8" />
+        </attvalues>
+      </edge>
+      <edge source="1949070400000001" target="1948122300000001" id="25">
+        <attvalues>
+          <attvalue for="5" value="9" />
+        </attvalues>
+      </edge>
+      <edge source="1949070400000001" target="1948122300000001" id="26">
+        <attvalues>
+          <attvalue for="5" value="10" />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>

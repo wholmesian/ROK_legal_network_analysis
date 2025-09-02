@@ -1,0 +1,199 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2024-12-10">
+    <creator>NetworkX 3.1</creator>
+  </meta>
+  <graph defaultedgetype="directed" mode="static" name="">
+    <attributes mode="static" class="edge">
+      <attribute id="5" title="networkx_key" type="long" />
+    </attributes>
+    <attributes mode="static" class="node">
+      <attribute id="0" title="title" type="string" />
+      <attribute id="1" title="declr_date" type="string" />
+      <attribute id="2" title="declr_num" type="long" />
+      <attribute id="3" title="enforce_date" type="string" />
+      <attribute id="4" title="category" type="string" />
+    </attributes>
+    <nodes>
+      <node id="1948083000000002" label="1948083000000002">
+        <attvalues>
+          <attvalue for="0" value="공포식령" />
+          <attvalue for="1" value="1948-08-30 00:00:00" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="1948-08-30 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1948120100000002" label="1948120100000002">
+        <attvalues>
+          <attvalue for="0" value="국가보안법" />
+          <attvalue for="1" value="1948-12-01 00:00:00" />
+          <attvalue for="2" value="10" />
+          <attvalue for="3" value="1948-12-01 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1948113000000001" label="1948113000000001">
+        <attvalues>
+          <attvalue for="0" value="국군조직법" />
+          <attvalue for="1" value="1948-11-30 00:00:00" />
+          <attvalue for="2" value="9" />
+          <attvalue for="3" value="1948-11-30 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1948122000000001" label="1948122000000001">
+        <attvalues>
+          <attvalue for="0" value="국적법" />
+          <attvalue for="1" value="1948-12-20 00:00:00" />
+          <attvalue for="2" value="16" />
+          <attvalue for="3" value="1948-12-20 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1948100200000001" label="1948100200000001">
+        <attvalues>
+          <attvalue for="0" value="국회법" />
+          <attvalue for="1" value="1948-10-02 00:00:00" />
+          <attvalue for="2" value="5" />
+          <attvalue for="3" value="1948-10-02 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1948122300000001" label="1948122300000001">
+        <attvalues>
+          <attvalue for="0" value="국회의원선거법" />
+          <attvalue for="1" value="1948-12-23 00:00:00" />
+          <attvalue for="2" value="17" />
+          <attvalue for="3" value="1948-12-23 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1948071700000001" label="1948071700000001">
+        <attvalues>
+          <attvalue for="0" value="대한민국헌법" />
+          <attvalue for="1" value="1948-07-17 00:00:00" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="1948-07-17 00:00:00" />
+          <attvalue for="4" value="기타" />
+        </attvalues>
+      </node>
+      <node id="1948092200000001" label="1948092200000001">
+        <attvalues>
+          <attvalue for="0" value="반민족행위처벌법" />
+          <attvalue for="1" value="1948-12-07 00:00:00" />
+          <attvalue for="2" value="13" />
+          <attvalue for="3" value="1948-12-28 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1948120700000001" label="1948120700000001">
+        <attvalues>
+          <attvalue for="0" value="반민족행위특별재판부부속기관조직법" />
+          <attvalue for="1" value="1948-12-07 00:00:00" />
+          <attvalue for="2" value="15" />
+          <attvalue for="3" value="1948-12-07 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1948120700000002" label="1948120700000002">
+        <attvalues>
+          <attvalue for="0" value="반민족행위특별조사기관조직법" />
+          <attvalue for="1" value="1948-12-07 00:00:00" />
+          <attvalue for="2" value="14" />
+          <attvalue for="3" value="1948-12-07 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1948083000000001" label="1948083000000001">
+        <attvalues>
+          <attvalue for="0" value="사면법" />
+          <attvalue for="1" value="1948-08-30 00:00:00" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="1948-08-30 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1948120400000001" label="1948120400000001">
+        <attvalues>
+          <attvalue for="0" value="심계원법" />
+          <attvalue for="1" value="1948-12-04 00:00:00" />
+          <attvalue for="2" value="12" />
+          <attvalue for="3" value="1948-12-04 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1948100900000001" label="1948100900000001">
+        <attvalues>
+          <attvalue for="0" value="양곡매입법" />
+          <attvalue for="1" value="1948-10-09 00:00:00" />
+          <attvalue for="2" value="7" />
+          <attvalue for="3" value="1948-10-09 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1948092500000001" label="1948092500000001">
+        <attvalues>
+          <attvalue for="0" value="연호에관한법률" />
+          <attvalue for="1" value="1948-09-25 00:00:00" />
+          <attvalue for="2" value="4" />
+          <attvalue for="3" value="1948-09-25 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1948120100000001" label="1948120100000001">
+        <attvalues>
+          <attvalue for="0" value="임시우편단속법" />
+          <attvalue for="1" value="1948-12-01 00:00:00" />
+          <attvalue for="2" value="11" />
+          <attvalue for="3" value="1948-12-01 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1948071700000002" label="1948071700000002">
+        <attvalues>
+          <attvalue for="0" value="정부조직법" />
+          <attvalue for="1" value="1948-07-17 00:00:00" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="1948-07-17 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1948111700000001" label="1948111700000001">
+        <attvalues>
+          <attvalue for="0" value="지방행정에관한임시조치법" />
+          <attvalue for="1" value="1948-11-17 00:00:00" />
+          <attvalue for="2" value="8" />
+          <attvalue for="3" value="1948-11-17 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+      <node id="1948100900000002" label="1948100900000002">
+        <attvalues>
+          <attvalue for="0" value="한글전용에관한법률" />
+          <attvalue for="1" value="1948-10-09 00:00:00" />
+          <attvalue for="2" value="6" />
+          <attvalue for="3" value="1948-10-09 00:00:00" />
+          <attvalue for="4" value="법률" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="1948113000000001" target="1948071700000001" id="0">
+        <attvalues>
+          <attvalue for="5" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="1948113000000001" target="1948071700000002" id="1">
+        <attvalues>
+          <attvalue for="5" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="1948071700000001" target="1948100200000001" id="2">
+        <attvalues>
+          <attvalue for="5" value="0" />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>
